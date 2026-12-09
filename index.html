@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>询盘工作台 · Sales Inquiry Desk</title>
+<link rel="stylesheet" href="desk.css">
+<header><div class="bar"><b><span class="mark" aria-hidden="true">↗</span> Sales Inquiry Desk</b><span id="mode">离线案例</span></div></header>
+<main>
+  <div class="head"><div><h1>销售询盘工作台</h1><p>核对客户需求与内部意见，准备跟进记录和对客回复。</p></div>
+    <label>当前来信<select id="case"></select></label></div>
+  <div class="grid">
+    <aside>
+      <section class="panel mail"><h2>客户来信</h2><div id="source"></div></section>
+      <p class="foot" id="deadline"></p>
+    </aside>
+    <div class="work">
+      <section class="panel"><div class="section-head"><h2>内部确认</h2><span id="progress"></span></div><div id="tasks"></div></section>
+      <section class="panel"><h2>销售输出</h2><div class="tabs" role="group" aria-label="选择输出"><button id="reply-tab">客户回复草稿</button><button id="note-tab">C4C 跟进备注</button></div>
+        <label class="sr" for="output">可编辑输出</label><textarea id="output" rows="6" placeholder="分析来信后生成"></textarea>
+        <div class="actions"><small>销售审阅后复制使用</small><button id="copy">复制草稿</button></div>
+      </section>
+    </div>
+  </div><p id="status" role="status"></p>
+</main><script src="desk.js"></script></html>
